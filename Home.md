@@ -3,4 +3,5 @@
 Welcome to the ruby-mpi wiki!
 
 
-[[Tested Environments]]
+* [[Tested Environments]]
+* [[Implemented functions]]  
