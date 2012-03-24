@@ -20,3 +20,6 @@
 
 * MPI_Comm_get_errhandler
 * MPI_Comm_set_errhandler
+
+* MPI_Finalize
+* MPI_Abort
