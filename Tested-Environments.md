@@ -1,6 +1,8 @@
 # Tested environments
 The git master are tested on the following environments
 
+## OpenMPI + Ruby 2.2
+* Fedora 23 x86_64 + openmpi-1.8.8-5.fc23.1 + ruby-2.2.4p230
 
 ## OpenMPI + Ruby 1.9
 * CentOS 5.6 x86_64 + openmpi-1.4-4.el5 + ruby-1.9.2p180
