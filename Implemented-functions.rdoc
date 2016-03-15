@@ -9,7 +9,7 @@
  size = world.size # MPI_Comm_size
  MPI.Finalize()
 
-= Blocking Send/Recv
+== Blocking Send/Recv
 * MPI_Send
 * MPI_Recv
  MPI.Init()
@@ -97,6 +97,7 @@
  p [rank, buf]
  MPI.Finalize()
 
+== Other
 * MPI_get_errhandler
 * MPI_set_errhandler
 
